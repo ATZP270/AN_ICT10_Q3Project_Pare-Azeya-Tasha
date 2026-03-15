@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>Players List</title>
+
+    <style>
+        body {
+            font-family: Times, serif;
+            justify-content: center;
+            background-color: #F7F4F1;
+            padding: 20px;
+            display: flex;
+        }
+
+        .container {
+            border-radius: 12px;
+            background-color: #FFFDFB;
+            max-width: 500px;
+            border: 3px solid #C7B8A5;
+            padding: 25px;
+            margin: 120px auto;
+            width: 100%;
+        }
+
+        h1 {
+            text-align: center;
+            color: #7A6A58;
+        }
+
+        ul#players {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        ul#players li {
+            background: #EFE6DD;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: #7A6A58;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .navbar-title {
+            color: white;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="navbar-title">Intramurals SY 2025-2026</div>
+        <a href="/AN_ICT10_Q3Skillstest_Pare, Azeya Tasha - Copy/index.html">Sign Up</a>
+        <a href="/AN_ICT10_Q3Seatwork2_Pare, Azeya Tasha - Copy/index.html">Team Checker</a>
+        <a href="/AN_ICT10_Q3Project_Pare, Azeya Tasha/index.html">Players</a>
+    </div>
+
+    <div class="container">
+        <h1>✧ Intramurals Players ✧</h1>
+
+        <ul id="players"></ul>
+
+        <p>Total players: <span id="count"></span></p>
+
+        <py-script src="main.py"></py-script>
+    </div>
+
+</body>
+
+</html>
